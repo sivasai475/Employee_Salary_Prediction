@@ -92,4 +92,4 @@ The notebook includes a scatter plot showing:
 - Add GUI using Flask or Streamlit
 
 ## Author
-Created as a Machine Learning project for income prediction using Python and Scikit-learn.
+CHUKKAPALLI SIVA SAI
